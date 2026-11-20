@@ -1,0 +1,79 @@
+<mxfile host="Electron">
+  <diagram name="Oldal-1" id="1kE5r6KGdYSanuWCxYQl">
+    <mxGraphModel dx="715" dy="435" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="KnJfw--3pLjr7L_dvRoD-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="x&lt;sub&gt;1&lt;/sub&gt;&lt;div&gt;x&lt;sub&gt;2&lt;/sub&gt;&lt;/div&gt;&lt;div&gt;x&lt;sub&gt;3&lt;/sub&gt;&lt;/div&gt;&lt;div&gt;.&lt;/div&gt;&lt;div&gt;.&lt;/div&gt;&lt;div&gt;.&lt;/div&gt;&lt;div&gt;x&lt;sub&gt;n&lt;/sub&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="140" width="20" x="100" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="KnJfw--3pLjr7L_dvRoD-2" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="169.83" y="238.11" as="sourcePoint" />
+            <mxPoint x="170" y="142" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KnJfw--3pLjr7L_dvRoD-3" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.143;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="120" y="142.01999999999998" as="sourcePoint" />
+            <mxPoint x="170" y="142" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KnJfw--3pLjr7L_dvRoD-4" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.143;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="120" y="160.01999999999998" as="sourcePoint" />
+            <mxPoint x="170" y="160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KnJfw--3pLjr7L_dvRoD-5" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.143;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="120" y="177.01999999999998" as="sourcePoint" />
+            <mxPoint x="170" y="177" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KnJfw--3pLjr7L_dvRoD-6" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.143;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="120" y="238.01999999999998" as="sourcePoint" />
+            <mxPoint x="170" y="238" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KnJfw--3pLjr7L_dvRoD-7" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="170" y="190" as="sourcePoint" />
+            <mxPoint x="210" y="190" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KnJfw--3pLjr7L_dvRoD-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="logikai műveletvégző egység" vertex="1">
+          <mxGeometry height="60" width="130" x="210" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="KnJfw--3pLjr7L_dvRoD-9" edge="1" parent="1" source="KnJfw--3pLjr7L_dvRoD-8" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="450" y="180" as="sourcePoint" />
+            <mxPoint x="400" y="160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KnJfw--3pLjr7L_dvRoD-10" edge="1" parent="1" source="KnJfw--3pLjr7L_dvRoD-8" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.338;entryDx=0;entryDy=0;entryPerimeter=0;" target="KnJfw--3pLjr7L_dvRoD-12" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="290" y="220" as="sourcePoint" />
+            <mxPoint x="400" y="190" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KnJfw--3pLjr7L_dvRoD-11" edge="1" parent="1" source="KnJfw--3pLjr7L_dvRoD-8" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.038;entryY=0.865;entryDx=0;entryDy=0;entryPerimeter=0;" target="KnJfw--3pLjr7L_dvRoD-12" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="290" y="220" as="sourcePoint" />
+            <mxPoint x="400" y="230" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KnJfw--3pLjr7L_dvRoD-12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="y&lt;sub&gt;1&lt;/sub&gt;&lt;div&gt;y&lt;sub&gt;2&lt;/sub&gt;&lt;/div&gt;&lt;div&gt;.&lt;/div&gt;&lt;div&gt;.&lt;/div&gt;&lt;div&gt;.&lt;/div&gt;&lt;div&gt;y&lt;sub&gt;3&lt;/sub&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="20" x="400" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="KnJfw--3pLjr7L_dvRoD-13" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Bemenet" vertex="1">
+          <mxGeometry height="30" width="60" x="80" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="KnJfw--3pLjr7L_dvRoD-14" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Kimenet" vertex="1">
+          <mxGeometry height="30" width="60" x="380" y="250" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
