@@ -1,0 +1,1379 @@
+[Main]
+FileType=CIR
+Version=12.00
+Program=Micro-Cap
+Component Version=10.00
+Shape Version=11.00
+Screen=1536,864
+MCAPVersion=12.2.0.5
+Key ID=Demo
+NLCnt=76
+TXCnt=1
+
+[shapedef]
+Name=283
+Block=0,8,56,152,0,18
+BlockLine="Line",-16,16
+BlockLine="Line",-16,32
+BlockLine="Line",-16,48
+BlockLine="Line",-16,64
+BlockLine="Line",-16,80
+BlockLine="Line",-16,96
+BlockLine="Line",-16,112
+BlockLine="Line",-16,128
+BlockLine="Line",-16,144
+BlockLine="None",72,16
+BlockLine="Line",72,32
+BlockLine="Line",72,48
+BlockLine="Line",72,64
+BlockLine="Line",72,80
+BlockLine="None",72,96
+BlockLine="None",72,112
+BlockLine="Line",72,128
+BlockLine="None",72,144
+FColor=None
+
+[shapedef]
+Name=LedAnim
+Led=-8,-8,8,8
+Line=0,8,0,24
+
+[shapedef]
+Name=Or.root
+Line=42,8,48,8
+Line=0,0,10,0
+Line=0,16,10,16
+Line=24,-4,6,-4
+Line=6,20,24,20
+Arc=5,-4,43,34 , 42,8,24,-4
+Arc=0,-4,12,20 , 6,20,6,-4
+Arc=5,-18,43,20 , 24,20,42,8
+
+[shapedef]
+Name=SwitchAnim
+Switch=-16,-16,32,32
+
+[shapedef]
+Name=Xor2
+Root="Xor.root",0,-16,0
+
+[shapedef]
+Name=Xor.root
+Root="Or.root",0,16,0
+Arc=-4,12,8,36 , 2,36,2,12
+
+[compdef]
+Name=Xor
+Definition=XOR
+Shape=Xor2
+Mask=4096
+Used=5
+Data1=2
+memo=Generic XOR Gate
+Label Offset=14,4,8,11
+PinCnt=3
+Pin="In1",0,0,-10,-3
+Pin="In2",0,2,-10,-1
+Pin="Out",6,1
+
+[compdef]
+Name=Animated Digital Switch
+Definition=DIGITAL SWITCH
+Shape=SwitchAnim
+Mask=4096
+Used=19
+memo=Animated Digital Switch
+Label Offset=14,24,22,-5
+PinCnt=1
+Pin="Out",4,1,-15,-4
+
+[compdef]
+Name=74283
+Definition=Subckt
+Shape=283
+Mask=20608
+Used=1
+memo=4-Bit Binary Full Adders With Fast Carry
+Label Offset=19,154,-3,14
+PinCnt=14
+Pin="A2",d,-2,4,19,7
+Pin="A1",d,-2,2,19,7
+Pin="A3",d,-2,6,19,7
+Pin="A4",d,-2,8,19,7
+Pin="B1",d,-2,10,19,7
+Pin="B2",d,-2,12,19,7
+Pin="B3",d,-2,14,19,7
+Pin="B4",d,-2,16,19,7
+Pin="C0",d,-2,18,19,7
+Pin="S1",d,9,4,-31,7
+Pin="S2",d,9,6,-31,7
+Pin="S3",d,9,8,-31,7
+Pin="S4",d,9,10,-31,7
+Pin="C4",d,9,16,-31,7
+
+[compdef]
+Name=Animated Digital LED
+Definition=DIGITAL LED
+Shape=LedAnim
+Mask=4096
+Used=19
+memo=Animated Digital LED
+Label Offset=11,-14,11,-13
+PinCnt=1
+Pin="In",0,3,5,0
+
+[Circuit]
+Window Placement=2,3, -1,-1, -8,-31, 104,104,1223,523
+Default Object=Color=#000080
+Default Object Font=Height=-15,FStyle=0,Color=#000080,Name=Arial
+Default Object Apply Border To Text=No
+Default Object Apply Fill To Text=No
+Default Object GridSnap=No
+NodeVoltageFormat=3
+CurrentFormat=3
+PowerFormat=3
+PathDelayFormat=3
+WarningFormat=3
+GridTextFormulaFormat=3
+SpiceType=AMBIGUOUS
+Title_Block_Border=None
+Title_Block=True
+Show Nodes=False
+Show Voltages=True
+Show Current=False
+Show Power=False
+Show Condition=False
+Show Pin Connections=False
+Show Connection Warnings=False
+Show Cross=False
+Show Attribute Text=True
+Show Grid Text=True
+
+[Comp]
+Name=Xor
+Px=1544,920
+
+[Attr]
+ON=14,4,PART
+V=U1
+Style=8192
+
+[Attr]
+ON=14,18,TIMING MODEL
+V=D0_GATE
+
+[Attr]
+ON=14,32,I/O MODEL
+V=IO_STD
+
+[Attr]
+ON=14,46,MNTYMXDLY
+V=0
+
+[Attr]
+ON=14,60,IO_LEVEL
+V=0
+
+[Attr]
+ON=14,74,POWER NODE
+V=$G_DPWR
+
+[Attr]
+ON=14,88,GROUND NODE
+V=$G_DGND
+
+[Attr]
+ON=0,0,PACKAGE
+V
+
+[Comp]
+Name=Xor
+Px=1544,992
+
+[Attr]
+ON=15,0,PART
+V=U2
+Style=8192
+
+[Attr]
+ON=14,18,TIMING MODEL
+V=D0_GATE
+
+[Attr]
+ON=14,32,I/O MODEL
+V=IO_STD
+
+[Attr]
+ON=14,46,MNTYMXDLY
+V=0
+
+[Attr]
+ON=14,60,IO_LEVEL
+V=0
+
+[Attr]
+ON=14,74,POWER NODE
+V=$G_DPWR
+
+[Attr]
+ON=14,88,GROUND NODE
+V=$G_DGND
+
+[Attr]
+ON=0,0,PACKAGE
+V
+
+[Comp]
+Name=Xor
+Px=1544,1064
+
+[Attr]
+ON=16,2,PART
+V=U3
+Style=8192
+
+[Attr]
+ON=14,18,TIMING MODEL
+V=D0_GATE
+
+[Attr]
+ON=14,32,I/O MODEL
+V=IO_STD
+
+[Attr]
+ON=14,46,MNTYMXDLY
+V=0
+
+[Attr]
+ON=14,60,IO_LEVEL
+V=0
+
+[Attr]
+ON=14,74,POWER NODE
+V=$G_DPWR
+
+[Attr]
+ON=14,88,GROUND NODE
+V=$G_DGND
+
+[Attr]
+ON=0,0,PACKAGE
+V
+
+[Comp]
+Name=Xor
+Px=1544,1136
+
+[Attr]
+ON=14,4,PART
+V=U4
+Style=8192
+
+[Attr]
+ON=14,18,TIMING MODEL
+V=D0_GATE
+
+[Attr]
+ON=14,32,I/O MODEL
+V=IO_STD
+
+[Attr]
+ON=14,46,MNTYMXDLY
+V=0
+
+[Attr]
+ON=14,60,IO_LEVEL
+V=0
+
+[Attr]
+ON=14,74,POWER NODE
+V=$G_DPWR
+
+[Attr]
+ON=14,88,GROUND NODE
+V=$G_DGND
+
+[Attr]
+ON=0,0,PACKAGE
+V
+
+[Comp]
+Name=Animated Digital Switch
+Px=1192,544
+
+[Attr]
+ON=14,24,PART
+V=A0
+Style=8192
+
+[Attr]
+ON=14,38,I/O MODEL
+V=IO_STD
+
+[Attr]
+ON=14,52,IO_LEVEL
+V=0
+
+[Attr]
+ON=14,66,POWER NODE
+V=$G_DPWR
+
+[Attr]
+ON=14,80,GROUND NODE
+V=$G_DGND
+
+[Attr]
+ON=14,94,STATE
+V=1
+
+[Attr]
+ON=0,0,PACKAGE
+V
+
+[Comp]
+Name=Animated Digital Switch
+Px=1192,616
+
+[Attr]
+ON=14,24,PART
+V=A1
+Style=8192
+
+[Attr]
+ON=14,38,I/O MODEL
+V=IO_STD
+
+[Attr]
+ON=14,52,IO_LEVEL
+V=0
+
+[Attr]
+ON=14,66,POWER NODE
+V=$G_DPWR
+
+[Attr]
+ON=14,80,GROUND NODE
+V=$G_DGND
+
+[Attr]
+ON=14,94,STATE
+V=0
+
+[Attr]
+ON=0,0,PACKAGE
+V
+
+[Comp]
+Name=Animated Digital Switch
+Px=1192,688
+
+[Attr]
+ON=14,24,PART
+V=A2
+Style=8192
+
+[Attr]
+ON=14,38,I/O MODEL
+V=IO_STD
+
+[Attr]
+ON=14,52,IO_LEVEL
+V=0
+
+[Attr]
+ON=14,66,POWER NODE
+V=$G_DPWR
+
+[Attr]
+ON=14,80,GROUND NODE
+V=$G_DGND
+
+[Attr]
+ON=14,94,STATE
+V=1
+
+[Attr]
+ON=0,0,PACKAGE
+V
+
+[Comp]
+Name=Animated Digital Switch
+Px=1192,760
+
+[Attr]
+ON=14,24,PART
+V=A3
+Style=8192
+
+[Attr]
+ON=14,38,I/O MODEL
+V=IO_STD
+
+[Attr]
+ON=14,52,IO_LEVEL
+V=0
+
+[Attr]
+ON=14,66,POWER NODE
+V=$G_DPWR
+
+[Attr]
+ON=14,80,GROUND NODE
+V=$G_DGND
+
+[Attr]
+ON=14,94,STATE
+V=0
+
+[Attr]
+ON=0,0,PACKAGE
+V
+
+[Comp]
+Name=Animated Digital Switch
+Px=1192,904
+
+[Attr]
+ON=15,24,PART
+V=B0
+Style=8192
+
+[Attr]
+ON=14,38,I/O MODEL
+V=IO_STD
+
+[Attr]
+ON=14,52,IO_LEVEL
+V=0
+
+[Attr]
+ON=14,66,POWER NODE
+V=$G_DPWR
+
+[Attr]
+ON=14,80,GROUND NODE
+V=$G_DGND
+
+[Attr]
+ON=14,94,STATE
+V=0
+
+[Attr]
+ON=0,0,PACKAGE
+V
+
+[Comp]
+Name=Animated Digital Switch
+Px=1192,976
+
+[Attr]
+ON=14,24,PART
+V=B1
+Style=8192
+
+[Attr]
+ON=14,38,I/O MODEL
+V=IO_STD
+
+[Attr]
+ON=14,52,IO_LEVEL
+V=0
+
+[Attr]
+ON=14,66,POWER NODE
+V=$G_DPWR
+
+[Attr]
+ON=14,80,GROUND NODE
+V=$G_DGND
+
+[Attr]
+ON=14,94,STATE
+V=1
+
+[Attr]
+ON=0,0,PACKAGE
+V
+
+[Comp]
+Name=Animated Digital Switch
+Px=1192,1048
+
+[Attr]
+ON=14,24,PART
+V=B2
+Style=8192
+
+[Attr]
+ON=14,38,I/O MODEL
+V=IO_STD
+
+[Attr]
+ON=14,52,IO_LEVEL
+V=0
+
+[Attr]
+ON=14,66,POWER NODE
+V=$G_DPWR
+
+[Attr]
+ON=14,80,GROUND NODE
+V=$G_DGND
+
+[Attr]
+ON=14,94,STATE
+V=1
+
+[Attr]
+ON=0,0,PACKAGE
+V
+
+[Comp]
+Name=Animated Digital Switch
+Px=1192,1120
+
+[Attr]
+ON=14,24,PART
+V=B3
+Style=8192
+
+[Attr]
+ON=14,38,I/O MODEL
+V=IO_STD
+
+[Attr]
+ON=14,52,IO_LEVEL
+V=0
+
+[Attr]
+ON=14,66,POWER NODE
+V=$G_DPWR
+
+[Attr]
+ON=14,80,GROUND NODE
+V=$G_DGND
+
+[Attr]
+ON=14,94,STATE
+V=0
+
+[Attr]
+ON=0,0,PACKAGE
+V
+
+[Comp]
+Name=Animated Digital Switch
+Px=1192,1264
+
+[Attr]
+ON=14,24,PART
+V=M
+Style=8192
+
+[Attr]
+ON=14,38,I/O MODEL
+V=IO_STD
+
+[Attr]
+ON=14,52,IO_LEVEL
+V=0
+
+[Attr]
+ON=14,66,POWER NODE
+V=$G_DPWR
+
+[Attr]
+ON=14,80,GROUND NODE
+V=$G_DGND
+
+[Attr]
+ON=14,94,STATE
+V=0
+
+[Attr]
+ON=0,0,PACKAGE
+V
+
+[Comp]
+Name=74283
+Style=ShowPinText
+Px=1744,616
+
+[Attr]
+ON=19,154,PART
+V=X1
+Style=8192
+
+[Attr]
+ON=19,168,NAME
+V=74283
+
+[Attr]
+ON=19,196,PACKAGE
+V=DIP16
+
+[Comp]
+Name=Animated Digital LED
+Px=1944,576
+
+[Attr]
+ON=11,-14,PART
+V=U14
+Style=8192
+
+[Attr]
+ON=11,0,I/O MODEL
+V=IO_STD
+
+[Attr]
+ON=11,14,IO_LEVEL
+V=0
+
+[Attr]
+ON=11,28,POWER NODE
+V=$G_DPWR
+
+[Attr]
+ON=11,42,GROUND NODE
+V=$G_DGND
+
+[Attr]
+ON=0,0,PACKAGE
+V
+
+[Comp]
+Name=Animated Digital LED
+Px=1944,648
+
+[Attr]
+ON=11,-14,PART
+V=U15
+Style=8192
+
+[Attr]
+ON=11,0,I/O MODEL
+V=IO_STD
+
+[Attr]
+ON=11,14,IO_LEVEL
+V=0
+
+[Attr]
+ON=11,28,POWER NODE
+V=$G_DPWR
+
+[Attr]
+ON=11,42,GROUND NODE
+V=$G_DGND
+
+[Attr]
+ON=0,0,PACKAGE
+V
+
+[Comp]
+Name=Animated Digital LED
+Px=1944,720
+
+[Attr]
+ON=11,-14,PART
+V=U16
+Style=8192
+
+[Attr]
+ON=11,0,I/O MODEL
+V=IO_STD
+
+[Attr]
+ON=11,14,IO_LEVEL
+V=0
+
+[Attr]
+ON=11,28,POWER NODE
+V=$G_DPWR
+
+[Attr]
+ON=11,42,GROUND NODE
+V=$G_DGND
+
+[Attr]
+ON=0,0,PACKAGE
+V
+
+[Comp]
+Name=Animated Digital LED
+Px=1944,792
+
+[Attr]
+ON=11,-14,PART
+V=U17
+Style=8192
+
+[Attr]
+ON=11,0,I/O MODEL
+V=IO_STD
+
+[Attr]
+ON=11,14,IO_LEVEL
+V=0
+
+[Attr]
+ON=11,28,POWER NODE
+V=$G_DPWR
+
+[Attr]
+ON=11,42,GROUND NODE
+V=$G_DGND
+
+[Attr]
+ON=0,0,PACKAGE
+V
+
+[Comp]
+Name=Animated Digital LED
+Px=1944,864
+
+[Attr]
+ON=11,-14,PART
+V=U18
+Style=8192
+
+[Attr]
+ON=11,0,I/O MODEL
+V=IO_STD
+
+[Attr]
+ON=11,14,IO_LEVEL
+V=0
+
+[Attr]
+ON=11,28,POWER NODE
+V=$G_DPWR
+
+[Attr]
+ON=11,42,GROUND NODE
+V=$G_DGND
+
+[Attr]
+ON=0,0,PACKAGE
+V
+
+[Wire]
+Pxs=1224,552,1728,552
+
+[Wire]
+Pxs=1728,552,1728,632
+
+[Wire]
+Pxs=1224,624,1224,648
+
+[Wire]
+Pxs=1224,648,1728,648
+
+[Wire]
+Pxs=1224,664,1224,696
+
+[Wire]
+Pxs=1224,664,1728,664
+
+[Wire]
+Pxs=1224,768,1248,768
+
+[Wire]
+Pxs=1248,680,1248,768
+
+[Wire]
+Pxs=1248,680,1728,680
+
+[Wire]
+Pxs=1224,912,1544,912
+
+[Wire]
+Pxs=1544,912,1544,920
+
+[Wire]
+Pxs=1592,928,1632,928
+
+[Wire]
+Pxs=1632,696,1632,928
+
+[Wire]
+Pxs=1632,696,1728,696
+
+[Wire]
+Pxs=1592,1000,1648,1000
+
+[Wire]
+Pxs=1648,712,1648,1000
+
+[Wire]
+Pxs=1648,712,1728,712
+
+[Wire]
+Pxs=1592,1072,1664,1072
+
+[Wire]
+Pxs=1664,728,1664,1072
+
+[Wire]
+Pxs=1664,728,1728,728
+
+[Wire]
+Pxs=1592,1144,1680,1144
+
+[Wire]
+Pxs=1680,744,1680,1144
+
+[Wire]
+Pxs=1680,744,1728,744
+
+[Wire]
+Pxs=1224,984,1544,984
+
+[Wire]
+Pxs=1544,984,1544,992
+
+[Wire]
+Pxs=1224,1056,1544,1056
+
+[Wire]
+Pxs=1544,1056,1544,1064
+
+[Wire]
+Pxs=1224,1128,1544,1128
+
+[Wire]
+Pxs=1544,1128,1544,1136
+
+[Wire]
+Pxs=1224,1272,1448,1272
+
+[Wire]
+Pxs=1696,760,1696,1272
+
+[Wire]
+Pxs=1696,760,1728,760
+
+[Wire]
+Pxs=1544,1272,1696,1272
+
+[Wire]
+Pxs=1544,1152,1544,1272
+
+[Wire]
+Pxs=1512,1080,1512,1272
+
+[Wire]
+Pxs=1512,1080,1544,1080
+
+[Wire]
+Pxs=1512,1272,1544,1272
+
+[Wire]
+Pxs=1480,1008,1480,1272
+
+[Wire]
+Pxs=1480,1008,1544,1008
+
+[Wire]
+Pxs=1480,1272,1512,1272
+
+[Wire]
+Pxs=1448,936,1544,936
+
+[Wire]
+Pxs=1448,936,1448,1272
+
+[Wire]
+Pxs=1448,1272,1480,1272
+
+[Wire]
+Pxs=1816,696,1944,696
+
+[Wire]
+Pxs=1944,672,1944,696
+
+[Wire]
+Pxs=1816,680,1912,680
+
+[Wire]
+Pxs=1912,680,1912,744
+
+[Wire]
+Pxs=1912,744,1944,744
+
+[Wire]
+Pxs=1816,664,1896,664
+
+[Wire]
+Pxs=1896,664,1896,816
+
+[Wire]
+Pxs=1896,816,1944,816
+
+[Wire]
+Pxs=1816,648,1880,648
+
+[Wire]
+Pxs=1880,648,1880,888
+
+[Wire]
+Pxs=1880,888,1944,888
+
+[Wire]
+Pxs=1824,600,1944,600
+
+[Wire]
+Pxs=1824,600,1824,744
+
+[Wire]
+Pxs=1816,744,1824,744
+
+[Grid Text]
+Text="Dynamic DC"
+Text="Temperature=27"
+Text="Displaying DC Voltages"
+Text="PGT = Total power generated = [PGT]"
+Text="PDT = Total power dissipated = [PDT]"
+BannerDC=True
+Px=16,117
+Height=-15
+Color=#800000
+Font=Arial
+GridSnap=False
+JustifyH=Left
+JustifyV=Bottom
+Formula=True
+CFill=#C0C0C0
+CBorder=#000000
+
+[Schematic]
+CurrentSection 0=0
+CurrentSection 1=0
+CurrentSection 2=0
+CurrentSection 3=0
+Splitter.xs=0
+Splitter.ys=0
+TextQuad=4099
+Scale=2
+GridType=GraphPaper
+GridUser=10
+ShapeGroups="Main","Euro","Polarity","Main1","Main11","Electrolytic","GroundArrow","DeMorgan"
+CalcRMS=False
+CalcAVG=False
+CalcPeak=False
+CalcVoltage=True
+DisplayMeasure=Last
+ShareScales=True
+
+[Tools]
+Pos=Top
+FILESAVEASOLD=No
+BOM=No
+FILEPCB=No
+PROBE=Yes
+SELECT=Yes
+PAN=Yes
+COMP=Yes
+TEXT=Yes
+WIRE=Yes
+WIRED=Yes
+BUS=Yes
+GRAPHIC=Yes
+FLOWCHART=Yes
+LINE=No
+ELLIPSE=No
+RECT=No
+DIAM=No
+ARC=No
+PIE=No
+TRIANGLE=No
+STAR=No
+LEFTBRK=No
+RIGHTBRK=No
+BOTHBRK=No
+META=No
+PARALLELOGRAM=No
+FC_PROCESS=No
+FC_ALT_PROCESS=No
+FC_DECISION=No
+FC_DATA=No
+FC_PREDEFPROCESS=No
+FC_INTERNALSTORAGE=No
+FC_DOCUMENT=No
+FC_MULTIDOCUMENT=No
+FC_TERMINATOR=No
+FC_PREPARATION=No
+FC_MANUALINPUT=No
+FC_MANUALOPERATION=No
+FC_CONNECTOR=No
+FC_OFFPAGECONNECTOR=No
+FC_PUNCHCARD=No
+FC_PUNCHEDTAPE=No
+FC_SUMMING_JUNCTION=No
+FC_OR=No
+FC_COLLATE=No
+FC_SORT=No
+FC_EXTRACT=No
+FC_MERGE=No
+FC_STORED_DATA=No
+FC_DELAY=No
+FC_SAS=No
+FC_MAGNETIC_DISK=No
+FC_DAS=No
+FC_DISPLAY=No
+SPREAD_SHEET=Yes
+POLYCLOS=No
+POLYOPEN=No
+FLAG=Yes
+INFO=Yes
+HELP=Yes
+HELP_SPICE=No
+LINK=Yes
+CHECK=Yes
+REGION_ENABLE=Yes
+TITLE_BLOCK=Yes
+DIGTRC=No
+DIGTRC2=No
+BUILD_COMMAND=Yes
+DIGALL=No
+GRIDTEXT=Yes
+COMPTEXT=Yes
+NODE=Yes
+MEASURED=Yes
+NODEV=Yes
+CURRENT=Yes
+POWER=Yes
+CONDITIN=Yes
+PIN=Yes
+CONNWARN=Yes
+CROSS=No
+GRID=Yes
+BORDER=Yes
+BORDERONE=Yes
+TITLE=Yes
+RUBBER=Yes
+PROPERTY=Yes
+STEP=Yes
+MIRROR=Yes
+ROTATE=Yes
+FLIPY=Yes
+FLIPX=Yes
+CIR_MAKEMACRO=No
+CLEARCUTWIRE=No
+CLIPBOARDCIRPAGE2BMM=No
+FINDCOMP=Yes
+FIND=Yes
+REPEAT=No
+REPLACE=No
+MODEL=Yes
+CIR2CKT=No
+ATTDISP=No
+ENABLE=Yes
+DISABLE=Yes
+ENABLE_WITH=Yes
+TOFRONT=Yes
+TOBACK=Yes
+SELNEXT=No
+PAGEADD=No
+PAGEADDTEXT=No
+ADDSECTION=No
+PAGEDEL=No
+ZOOMIN=Yes
+ZOOMOUT=Yes
+AUTOSCALECIR=Yes
+GOTOFLAG=No
+UPLEVEL=Yes
+COLOR=Yes
+FONT=Yes
+STYLE=Yes
+DM_LAST=No
+DM_RMS=No
+DM_AVG=No
+DM_PEAK=No
+GRID_NONE=No
+GRID_NORMAL=No
+GRID_BOLD_5=No
+GRID_BOLD_6=No
+GRID_BOLD_USER=No
+GRAPH_PAPER=No
+SPLITCIRTEXTH=No
+SPLITCIRTEXTV=No
+SPACE_SPLITTERS_EVENLY=No
+NORMALCIR=No
+RENAMEDEFINE=No
+RENAMECMP=No
+ATTALIGN=No
+RESETNODEPOS=No
+FIT2STANDARD=No
+NODESNAP=No
+MOVETEXT=No
+TEXTINC=No
+TOGGLETEXT=No
+TOGGLEMODE=No
+TOLERANCE=No
+ALIGNAB=No
+ALIGNLEFT=No
+ALIGNCENTER=No
+ALIGNRIGHT=No
+ALIGNTOP=No
+ALIGNMIDDLES=No
+ALIGNBOTTOM=No
+
+[Section]
+Index=0
+Name="circuit1"
+Type=Main
+Enable=True
+CurrentPage 0=0
+CurrentPage 1=0
+CurrentPage 2=0
+CurrentPage 3=0
+TabSize 0=425
+TabSize 1=425
+TabSize 2=425
+TabSize 3=425
+
+[Page]
+Index=0
+Section=0
+Print=True
+Enable=True
+Name=Main
+PrinterScale=1.1313243297722233
+Scale 0=1
+Scale 1=1
+Scale 2=1
+SB 3=485,368
+Scale 3=2
+Px=1095,582
+WinBackGround Color=#FFFFFF
+Select Color=#FF0000
+Anchor Color=#000000
+Select Box Color=#000080
+Grid Text Color=Height=-12,FStyle=0,Color=#0000FF,Name=Verdana
+Grid Text RTF=False
+Grid Text Angle=0
+Grid Text GridSnap=True
+Grid Text PinIt=False
+Grid Text JustifyH=Left
+Grid Text JustifyV=Bottom
+Grid GradientColor2=None
+Grid OutlineThickness=1
+Grid OutlineColor=None
+Component Color=#0000FF
+Attribute Text=Height=-12,FStyle=0,Color=#008000,Name=Verdana
+Wire Color=#008000
+Bus Color=#008000
+Pin Connection=Height=-10,FStyle=0,Color=#FF0000,Name=Arial
+Pin Marker Color=#008000
+Node Number=Height=-11,FStyle=0,Color=#FF00FF,Name=Arial
+Node Voltage Color=Height=-11,FStyle=0,Color=#000000,Name=Arial
+Dynamic AC Voltage Color=#E4E4E4
+Text Banner Text=Height=-15,FStyle=0,Color=#800000,Name=Arial
+Title Block Background=#C0C0C0
+Current=Height=-11,FStyle=0,Color=#0000FF,Name=Arial
+Power/Condition=Height=-11,FStyle=0,Color=#FF0000,Name=Arial
+Digital Path Color=#FF0000
+Title Block Border=#000000
+Disabled	Color=#C0C0C0
+Search Color=#FFFF00
+Grid Color=#000000
+Graph Paper=#E4E4E4
+Digital 0 Color=#000000
+Digital R Color=#FFFF00
+Digital F Color=#FFFF00
+Digital 1 Color=#FF0000
+Digital X Color=#C0C0C0
+Digital Z Color=#808080
+Block Select Color=#51F998
+
+[Page]
+Index=1
+Section=0
+Type=Text
+Print=False
+Enable=True
+Name=Text
+Font=Height=-15,FStyle=0,Color=#000000,Name=Courier New
+Comment Color=#008000
+WinBackGround Color=#FFFFFF
+Disabled	Color=#C0C0C0
+KeyWord Color=#0000FF
+Error	Color=#FF0000
+Search Color=#FFFF00
+
+[Page]
+Index=2
+Section=0
+Type=Text
+Print=False
+Enable=True
+Name=Models
+Font=Height=-15,FStyle=0,Color=#000000,Name=Courier New
+Comment Color=#008000
+WinBackGround Color=#FFFFFF
+Disabled	Color=#C0C0C0
+KeyWord Color=#0000FF
+Error	Color=#FF0000
+Search Color=#FFFF00
+
+[Page]
+Index=3
+Section=0
+Type=Info
+Print=False
+Enable=True
+Name=Info
+Font=Height=-15,FStyle=0,Color=#000000,Name=Courier New
+Comment Color=#008000
+WinBackGround Color=#FFFFFF
+Disabled	Color=#C0C0C0
+KeyWord Color=#0000FF
+Error	Color=#FF0000
+Search Color=#FFFF00
+
+[Text Area]
+Section=0
+Page=1
+
+[Text Area]
+Section=0
+Page=2
+Text=* Schematic File
+Text=*
+Text=* Syntax:
+Text=* .MODEL <model name> [AKO:<reference model name>] <ModelType>
+Text=* +([<parameter name>=<value>][LOT[/#][/GAUSS|/UNIFORM|/WCASE]=[<tol>[%]] |[-<low>%,<high>%]][DEV[/#][/GAUSS|/UNIFORM|/WCASE]=[<tol>[%]]...)
+Text=* ModelType must be one of OPA,D,NPN,NMOS,NJF,PUL,SIN,TRN,CORE,GASFET,VSWITCH,ISWITCH,CAP,IND,RES,PNP,PMOS,PJF,DOUTPUT,DINPUT,UADC,UDAC,UGATE,UTGATE,UEFF,UGFF,UDLY,UPLD,UROM,URAM,UBGT,UIO,LPNP,NIGBT,I,V
+Text=*
+Text=*Examples:
+Text=* .MODEL 2N2222A NPN(BF=150 IS=1E-14)
+Text=* .model M1 NMOS(KP=2.5E-5 VTO=1.345 CGDO=14.67p CGBO=4.566p)
+Text=* .MODEL DK D(IS=1E-18)
+Text=* .model 2N2222A AKO:2N2222 NPN (BF=55 ISE=10F)
+Text=* .Model BJT1 NPN (RE=12 LOT/1/GAUSS=30% DEV/2/UNIFORM=2%)
+Text=*
+Text=* A .cir file is typically found in the data directory
+Text=*
+
+[InfoPage]
+InfoPage=True
+Warnings=True
+System=True
+Defines=True
+Array=True
+Model=True
+Measure=True
+MacroSubckt=True
+NotUsed=True
+ComponentCounts=True
+VariablizePaths=False
+DontShowPaths=False
+SimulationLog=True
+
+[Limits]
+Analysis=DynamicAC
+FirstValueDisplay=Mag
+SecondValueDisplay=PhaseDeg
+PlaceText=True
+
+[Limits]
+Analysis=DynamicDC
+Temp=27
+SliderPer=10
+PlaceText=True
+
+[Pane]
+Analysis=Transient
+
+[Pane]
+Analysis=AC
+
+[Pane]
+Analysis=DC
+
+[Pane]
+Analysis=HmDistortion
+
+[Pane]
+Analysis=ImDistortion
+
+[Pane]
+Analysis=Stability
+
+[WCTolerance]
+Var Width=100
+Nominal Width=72
+Tol Width=152
+Tol Name=Drift
+Col Width Neq=50
+Col Width Pos=50
+Col Width Rnd=50
+
+[WCFiles]
+UseFile=<Library>Standard.tlib
+AVAILABLE_FILE=<Library>Standard.tlib
+
+[OPMethods]
+Analysis=Transient
+Standard Newton-Raphson=0,0
+Source Stepping=0,0
+Diagonal Gmin Stepping=0,0
+Junction Gmin Stepping=0,0
+Pseudo Transient=0,0
+
+[OPMethods]
+Analysis=AC
+Standard Newton-Raphson=0,0
+Source Stepping=0,0
+Diagonal Gmin Stepping=0,0
+Junction Gmin Stepping=0,0
+Pseudo Transient=0,0
+
+[OPMethods]
+Analysis=DC
+Standard Newton-Raphson=0,0
+Source Stepping=0,0
+Diagonal Gmin Stepping=0,0
+Junction Gmin Stepping=0,0
+Pseudo Transient=0,0
+
+[OPMethods]
+Analysis=HmDistortion
+Standard Newton-Raphson=0,0
+Source Stepping=0,0
+Diagonal Gmin Stepping=0,0
+Junction Gmin Stepping=0,0
+Pseudo Transient=0,0
+
+[OPMethods]
+Analysis=ImDistortion
+Standard Newton-Raphson=0,0
+Source Stepping=0,0
+Diagonal Gmin Stepping=0,0
+Junction Gmin Stepping=0,0
+Pseudo Transient=0,0
+
+[OPMethods]
+Analysis=Stability
+Standard Newton-Raphson=0,0
+Source Stepping=0,0
+Diagonal Gmin Stepping=0,0
+Junction Gmin Stepping=0,0
+Pseudo Transient=0,0
+
+[OPMethods]
+Analysis=DynamicAC
+Standard Newton-Raphson=0,0
+Source Stepping=0,0
+Diagonal Gmin Stepping=0,0
+Junction Gmin Stepping=0,0
+Pseudo Transient=0,0
+
+[OPMethods]
+Analysis=DynamicDC
+Standard Newton-Raphson=0,0
+Source Stepping=0,0
+Diagonal Gmin Stepping=0,0
+Junction Gmin Stepping=0,0
+Pseudo Transient=0,0
